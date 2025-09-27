@@ -1,0 +1,48 @@
+{
+  "projects": [
+    {
+      "id": "cosmic-dreams",
+      "title": "Cosmic Dreams",
+      "category": "Illustration",
+      "tags": ["Digital Art", "Space", "Fantasy"],
+      "thumbnail": "/placeholder.svg?height=400&width=600",
+      "images": ["/placeholder.svg?height=800&width=1200", "/placeholder.svg?height=600&width=900"],
+      "description": "A series of cosmic illustrations exploring the beauty of space and imagination.",
+      "tools": ["Procreate", "Photoshop", "Illustrator"],
+      "year": "2024"
+    },
+    {
+      "id": "brand-packaging",
+      "title": "Artisan Coffee Packaging",
+      "category": "Packaging",
+      "tags": ["Branding", "Print Design", "Coffee"],
+      "thumbnail": "/placeholder.svg?height=400&width=600",
+      "images": ["/placeholder.svg?height=800&width=1200", "/placeholder.svg?height=600&width=900"],
+      "description": "Complete packaging design for a premium artisan coffee brand.",
+      "tools": ["Illustrator", "Photoshop", "InDesign"],
+      "year": "2024"
+    },
+    {
+      "id": "3d-character",
+      "title": "Fantasy Character",
+      "category": "3D Art",
+      "tags": ["3D Modeling", "Character Design", "Fantasy"],
+      "thumbnail": "/placeholder.svg?height=400&width=600",
+      "images": ["/placeholder.svg?height=800&width=1200", "/placeholder.svg?height=600&width=900"],
+      "description": "A detailed 3D fantasy character created for game development.",
+      "tools": ["Blender", "Substance Painter", "ZBrush"],
+      "year": "2023"
+    },
+    {
+      "id": "mobile-app-ui",
+      "title": "Wellness App UI",
+      "category": "UX/UI",
+      "tags": ["Mobile Design", "UX", "Health"],
+      "thumbnail": "/placeholder.svg?height=400&width=600",
+      "images": ["/placeholder.svg?height=800&width=1200", "/placeholder.svg?height=600&width=900"],
+      "description": "Complete UI/UX design for a mental wellness mobile application.",
+      "tools": ["Figma", "Principle", "Adobe XD"],
+      "year": "2024"
+    }
+  ]
+}
